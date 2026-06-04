@@ -1,7 +1,7 @@
 # Build command
 # docker build --platform=linux/amd64  --no-cache -t prowler:latest .
 
-ARG PROWLER_VERSION=latest
+ARG PROWLER_VERSION=latest@sha256:5a67166e1948978a02d72b56efa7b8fb138e08679244b609abf3d387f0aff724
 
 FROM toniblyx/prowler:${PROWLER_VERSION}
 
